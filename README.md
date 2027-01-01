@@ -134,18 +134,28 @@ Estou documentando meu trabalho enquanto evoluo como desenvolvedor. Aqui vou des
 ## 📊 GitHub Analytics
 
 <div align="center">
-<table>
-  <tr>
-    <td align="center">
-      <img width="420" src="https://github-readme-stats.vercel.app/api?username=GuilhermeNSantos&show_icons=true&hide_border=true&count_private=true&card_width=420&bg_color=0a1f44&title_color=FFD43B&icon_color=4B8BBE&text_color=e2e8f0&ring_color=FFD43B" />
-    </td>
-    <td align="center">
-      <img width="420" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuilhermeNSantos&layout=compact&hide_border=true&card_width=420&bg_color=0a1f44&title_color=FFD43B&text_color=e2e8f0" />
-    </td>
-  </tr>
-</table>
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GuilhermeNSantos&theme=github_dark"
+    alt="Resumo das contribuições de Guilherme no GitHub"
+    width="100%"
+  />
 
-<img width="860" src="https://github-readme-streak-stats.herokuapp.com/?user=GuilhermeNSantos&hide_border=true&background=0a1f44&ring=FFD43B&fire=FFD43B&currStreakNum=ffffff&currStreakLabel=FFD43B&sideNums=ffffff&sideLabels=4B8BBE&dates=a0aec0" />
+  <br />
+
+  <a href="https://github.com/GuilhermeNSantos">
+    <img
+      src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GuilhermeNSantos&theme=github_dark"
+      alt="Linguagens mais usadas nos repositórios de Guilherme"
+      width="49%"
+    />
+  </a>
+  <a href="https://github.com/GuilhermeNSantos">
+    <img
+      src="https://github-readme-streak-stats.herokuapp.com/?user=GuilhermeNSantos&hide_border=true&background=0a1f44&ring=FFD43B&fire=FFD43B&currStreakNum=ffffff&currStreakLabel=FFD43B&sideNums=ffffff&sideLabels=4B8BBE&dates=a0aec0"
+      alt="Sequência de contribuições de Guilherme"
+      width="49%"
+    />
+  </a>
 </div>
 
 ---
